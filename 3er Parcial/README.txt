@@ -1,6 +1,6 @@
 LOGICFLOW - MOTOR DE INFERENCIA EXTENDIDO
 ========================================
-nArchivo: logicflow_extendido.py
+Archivo: logicflow_extendido.py
 
 EJECUTAR DESDE VISUAL STUDIO CODE
 1. Abre la carpeta que contiene Motor_de_inferencia_extendido.py.
