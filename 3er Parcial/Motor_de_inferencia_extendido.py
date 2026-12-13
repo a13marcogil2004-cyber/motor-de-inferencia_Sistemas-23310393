@@ -1,9 +1,3 @@
-"""LogicFlow · Sistema experto con tableaux, encadenamientos y voz.
-Python 3.9+ | GUI Tkinter | Voz opcional: SpeechRecognition, PyAudio, pyttsx3.
-
-Limitación intencional: encadenamiento sobre reglas de Horn con literales,
-no sobre cualquier fórmula proposicional. Tableaux acepta las cinco conectivas.
-"""
 from __future__ import annotations
 import json
 import queue
